@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Complete Math Homework.",
+    "done": true
+  },
+  {
+    "text": "Morning walk.",
+    "done": true
+  },
+  {
+    "text": "Submit assignment.",
+    "done": true
+  },
+  {
+    "text": "Pay Bills.",
+    "done": false
+  },
+  {
+    "text": "Plan for next day.",
+    "done": false
+  },
+  {
+    "text": "Buy milk.",
+    "done": true
+  },
+  {
+    "text": "Submit internship project GitHub link.",
+    "done": true
+  }
+]
