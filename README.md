@@ -23,9 +23,9 @@ Overall, this project is useful, beginner-friendly, and easy to expand with more
 HOW TO RUN THE PROJECT
 
 1. First, make sure Python is installed on your system.  
-2. Save the project file as `todo_app.py`.  
+2. Save the project file as `source_code.py`.  
 3. Open the terminal or command prompt in the project folder.  
-4. Run the command: `python todo_app.py`  
+4. Run the command: `python source_code.py`  
 5. The Tkinter window will open, and you can start adding your tasks.  
 6. Any task you add will be saved automatically in the JSON file.  
 
